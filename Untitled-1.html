@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8">
+        <meta name name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Outils Rapides</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <header>
+            <h1>🛠️​ Outils Rapides</h1>
+            <p>Convertisseurs et calculs pratiques en un clic</p>
+        </header>
+        <main>
+            <!-- Convertisseur EUR -> MAD-->
+             <section>
+                <h2>💱​ convertisseur EURO -> Dirhams</h2>
+                <input type="number" id="euro" placeholder="Montant en €">
+                <button onclick="convertEuro()">Convertir</button>
+                <p id="mad"></p>
+             </section>
+             <!-- Calculateur IMC -->
+              <section>
+                <h2>⚖️​ Calculateur IMC</h2>
+                <imput type="number" id="poids" placeholder="Poids (kg)">
+                <imput type="number" id="Taille" placeholder="Taille (cm)">
+                <button onclick="calculIMC()">Calculer</button>    
+                <p id="resultIMC"></p>
+              </section>
+              <!-- Bloc-Notes -->
+               <section>
+                <h2>📒​ Bloc-notes en ligne</h2>
+                <textarea id="notes" placeholder="Ecris tes notes ice ..."></textarea>
+                <button onclick="sauverNote()">Sauvegarder</button>
+                <p id="saveMessage"></p>
+               </section>
+        </main>
+        <footer>
+            <p> ©️ 2025 - Outils Rapides​</p>
+        </footer>
+        <script src="script.js"> </script>
+    </body>
+</html>
